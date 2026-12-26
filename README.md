@@ -1,0 +1,26 @@
+# Physical DIY Projects
+
+A curated list of physical DIY projects with the original project guide and the tools needed to build them.
+
+| Project name | Project link | Tools |
+|---|---|---|
+| DIY Smart Glasses | https://electronics.alibaba.com/buyingguides/diy-smart-glasses-guide-build-your-own-in-2026 | Soldering iron, multimeter, 3D printer, CAD software, optical-alignment jig or laser pointer, small hand tools, computer and USB cable |
+
+## How to add a project
+
+1. Link to the original project guide or official repository.
+2. Check the list to avoid duplicates.
+3. List the main tools required to complete the build.
+4. Add the project using the existing table format.
+
+## Daily update policy
+
+This list should be updated daily with useful, verified physical DIY projects.
+
+Daily checklist:
+
+- [ ] Find a practical physical DIY project.
+- [ ] Verify that the project link works.
+- [ ] Check for duplicate projects or links.
+- [ ] Identify the main tools required.
+- [ ] Add only a clear, buildable project.
