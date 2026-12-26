@@ -4,7 +4,7 @@ A curated list of physical DIY projects with the original project guide and the 
 
 | Project name | Project link | Tools |
 |---|---|---|
-| DIY Smart Glasses | https://electronics.alibaba.com/buyingguides/diy-smart-glasses-guide-build-your-own-in-2026 | Soldering iron, multimeter, 3D printer, CAD software, optical-alignment jig or laser pointer, small hand tools, computer and USB cable |
+| DIY Smart Glasses | https://electronics.alibaba.com/buyingguides/diy-smart-glasses-guide-build-your-own-in-2026 | Soldering iron, multimeter, 3D printer, optical-alignment jig or laser pointer, small hand tools, and a computer with Arduino IDE or PlatformIO |
 
 ## How to add a project
 
