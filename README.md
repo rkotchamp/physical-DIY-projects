@@ -17,12 +17,12 @@ A curated list of physical DIY projects with their project type, similar example
 
 ## Daily update policy
 
-This list should be updated daily with useful, verified physical DIY projects.
+This list should be updated daily with exactly three useful, verified physical DIY projects.
 
 Daily checklist:
 
-- [ ] Find a practical physical DIY project.
-- [ ] Verify that the project link works.
+- [ ] Find three practical physical DIY projects.
+- [ ] Verify that all three project links work.
 - [ ] Check for duplicate projects or links.
-- [ ] Identify the main tools required.
-- [ ] Add only a clear, buildable project.
+- [ ] Identify each project's type, similar examples, and main tools.
+- [ ] Add exactly three clear, buildable projects.
